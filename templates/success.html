@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>提交成功</title>
+</head>
+<body>
+    <h2>学生信息提交成功</h2>
+    <p>学号：{{ data.student_id }}</p>
+    <p>姓名：{{ data.name }}</p>
+    <p>年龄：{{ data.age }}</p>
+    <p>邮箱：{{ data.email }}</p>
+    <p>专业：{{ data.major }}</p>
+    <br>
+    <a href="{% url 'student_form' %}">返回继续录入</a>
+</body>
+</html>
